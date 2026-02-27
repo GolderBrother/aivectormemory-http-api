@@ -1,0 +1,22 @@
+{
+  "name": "aivectormemory-http-api",
+  "version": "1.0.0",
+  "description": "将 AIVectorMemory MCP 工具包装成 HTTP 接口，供多个 Agent 调用",
+  "main": "aivectormemory-http-server.js",
+  "scripts": {
+    "start": "node aivectormemory-http-server.js",
+    "test": "curl http://localhost:9081/health"
+  },
+  "keywords": [
+    "aivectormemory",
+    "mcp",
+    "http-api",
+    "vector-memory",
+    "ai-memory"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
